@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+:root{
+    --primary-color: #edf2fc;
+    --secondary-color: #212121;
+
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-image: url(https://cdn.mos.cms.futurecdn.net/v2/t:0,l:0,cw:2332,ch:1312,q:80,w:2332/G7CHocPDfEqzHbxVZiVNjA.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#header{
+    width: 100%;
+    height: 60px;
+    position: absolute;
+    top: -100;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    animation-name: third;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+}
+@keyframes third{
+    from{
+        top: -100px;
+    }
+    to{
+        top: 0;
+    }
+}
+#left{
+    display: flex;
+    gap: 10px;
+}
+#left h3{
+    font-size: 15px;
+    text-transform: uppercase;
+    color: white;
+}
+#left i{
+    color: white;
+}
+#right{
+    display: flex;
+    gap: 40px;
+}
+#right a{
+    color:white;
+    text-decoration: none;
+}
+#right a:hover{
+    border-bottom: 2px solid white;
+}
+#right i{
+    color: white;
+}
+input{
+    width: 100px;
+    height: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ffffff94;
+}
+input::placeholder{
+    color: white;
+    padding-left: 30px;
+}
+img{
+    width: 800px;
+    height: 300px;
+    position: absolute;  
+    top: 80px;  
+    right: -500px;
+    animation-name: first;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+}
+@keyframes first{
+    from{
+        top: 80px;
+        right: -500px;
+    }
+    to{
+        top: 80px;
+        right: 0;
+    }
+}
+#para{
+    width: 350px;
+    height: 150px;
+    background-color: transparent;
+    position: absolute;
+    left: -100px;
+    top: 120px;
+    animation-name: second;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+@keyframes second{
+    from{
+        left: -100px;
+    }
+    to{
+        left: 100px;
+    }
+}
+#para h2{
+    color: white;
+    text-transform: capitalize;
+    font-size: 38px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#para h1{
+    color: white;
+    text-transform: uppercase;
+    font-size: 60px;
+    font-family: Arial;
+}
+#I-box{
+    width: 340px;
+    height: 50px;
+    background-color: transparent;
+    position: absolute;
+    left: 100px;
+    top: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.box-3{
+    width: 110px;
+    height: 30px;
+    background-color: #ffffff96;
+    backdrop-filter: blur(4px);
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+}
+.box-3 p{
+    text-transform: uppercase;
+    font-size: 15px;
+    color: black;
+}
+#where{
+    width: 200px;
+    height: 70px;
+    background-color: #ffffff96;
+    position: absolute;
+    left: 100px;
+    top: 380px;
+    padding: 10px;
+    backdrop-filter: blur(4px);
+}
+#from{
+    width: 200px;
+    height: 70px;
+    background-color: #ffffff96;
+    position: absolute;
+    left: 305px;
+    top: 380px;
+    padding: 10px;
+    backdrop-filter: blur(3px);
+}
+#date{
+    width: 150px;
+    height: 70px;
+    background-color: #ffffff96;
+    position: absolute;
+    left: 510px;
+    top: 380px;
+    padding: 10px;
+    backdrop-filter: blur(2px);
+}
+#cabin{
+    width: 150px;
+    height: 70px;
+    background-color: #ffffff96;
+    position: absolute;
+    left: 665px;
+    top: 380px;
+    padding: 10px;
+    backdrop-filter: blur(1px);
+}
+p{
+    font-size: 12px;
+}
+#II-box{
+    width: 523px;
+    height: 50px;
+    background-color: transparent;
+    position: absolute;
+    left: 100px;
+    top: 465px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: space-between;
+}
+.boxx-3{
+    width: 170px;
+    height: 30px;
+    background-color: #ffffff96;
+    backdrop-filter: blur(4px);
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    justify-content: space-between;
+    display: flex;
+}
+.boxx-3 p{
+    text-transform: uppercase;
+    font-size: 12px;
+    color: black;
+}
